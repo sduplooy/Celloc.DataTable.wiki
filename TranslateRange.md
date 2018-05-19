@@ -14,7 +14,7 @@ myDataTable.Translate("A1:B?") //((0,0),(1,2))
 To translate a range with an unknown number of columns, specify the range as, for example, `A1:?2`:
 
 ```C#
-myDataTable.Translate("A1:?2") //((0,0),(1,2))
+myDataTable.Translate("A1:??") //((0,0),(1,2))
 ```
 
 To translate a range with an unknown number of rows and columns, specify the range as, for example, `A1:??`:
