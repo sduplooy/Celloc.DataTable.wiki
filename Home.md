@@ -2,12 +2,12 @@
 # What is Celloc.DataTable?
 
 Celloc.DataTable is a a DataTable extension for Celloc. It provides the following DataTable extension methods:
-* [Contains]()
-* [GetValue]()
-* [GetValuesByRow]()
-* [GetValuesByColumn]()
-* [TranslateRange]()
-* [TranslateCell]()
+* [Contains](https://github.com/sduplooy/Celloc.DataTable/wiki/Contains)
+* [GetValue](https://github.com/sduplooy/Celloc.DataTable/wiki/GetValue)
+* [GetValuesByRow](https://github.com/sduplooy/Celloc.DataTable/wiki/GetValuesByRow)
+* [GetValuesByColumn](https://github.com/sduplooy/Celloc.DataTable/wiki/GetValuesByColumn)
+* [TranslateRange](https://github.com/sduplooy/Celloc.DataTable/wiki/TranslateRange)
+* [TranslateCell](https://github.com/sduplooy/Celloc.DataTable/wiki/TranslateCell)
 
 # How do I get it?
 
