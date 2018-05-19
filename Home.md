@@ -11,4 +11,5 @@ Celloc.DataTable is a a DataTable extension for Celloc. It provides the followin
 
 # How do I get it?
 
-`PM> Install-Package Celloc`
+To install the package from NuGet, run the following command:
+`PM> Install-Package Celloc.DataTable`
