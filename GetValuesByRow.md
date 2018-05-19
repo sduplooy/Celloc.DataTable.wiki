@@ -10,11 +10,11 @@ var result = myDataTable.GetValuesByRow("A1:B2");
 // result[0] == [A1, B1]
 // result[1] == [A2, B2]
 ```
-To get the values of a range, where the number of columns is unknown, use the GetValuesByColumn method:
-var result = myDataTable.GetValuesByRow("A1:B2");
-// result[0] == [A1, B1, C1]
-// result[1] == [A2, B2, C2]
-// result[2] == [A3, B3, C3]
+To get the values of a range, where the number of rows is unknown, use the GetValuesByRow method:
+var result = myDataTable.GetValuesByRow("A1:B?");
+// result[0] == [A1, B1]
+// result[1] == [A2, B2]
+// result[2] == [A3, B3]
 
 or
 
