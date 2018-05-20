@@ -1,4 +1,4 @@
-![Logo](https://raw.githubusercontent.com/wiki/sduplooy/Celloc/images/186401-64.png)
+![Logo](https://raw.githubusercontent.com/wiki/sduplooy/Celloc/images/186401-64-plugin.png)
 # What is Celloc.DataTable?
 
 Celloc.DataTable is a a DataTable extension for Celloc. It provides the following DataTable extension methods:
