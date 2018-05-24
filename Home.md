@@ -8,6 +8,7 @@ Celloc.DataTable is a a DataTable extension for Celloc. It provides the followin
 * [GetValuesByColumn](https://github.com/sduplooy/Celloc.DataTable/wiki/GetValuesByColumn)
 * [TranslateRange](https://github.com/sduplooy/Celloc.DataTable/wiki/TranslateRange)
 * [TranslateCell](https://github.com/sduplooy/Celloc.DataTable/wiki/TranslateCell)
+* [Shift](https://github.com/sduplooy/Celloc.DataTable/wiki/Shift)
 
 # How do I get it?
 
